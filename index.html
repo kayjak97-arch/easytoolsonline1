@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>EasyTools — Free Calculators, Converters & Online Tools</title>
-<meta name="description" content="Free online calculators, converters, invoice and receipt makers, QR codes, text tools and everyday utilities. Fast, mobile-friendly and no signup required.">
+<title>EasyTools — 30+ Free Online Tools, Calculators & Generators</title>
+<meta name="description" content="Explore 30+ free online tools: calculators, language translator, English spell checker, fancy text and name generators, calorie and weight logs, step tracker and more. Mobile-friendly and no signup required.">
 <meta name="theme-color" content="#0f172a">
 <meta name="robots" content="index,follow">
-<meta property="og:title" content="EasyTools — Free Online Tools">
-<meta property="og:description" content="Fast, simple and free tools for everyday work, business and personal tasks.">
+<link rel="canonical" href="https://easytoolsonline1.netlify.app/">
+<meta name="google-site-verification" content="iT_7pDaYJEajwtSQ7LKmCcWabho6Gf4J9Ek1-aXfjsk">
+<meta property="og:title" content="EasyTools — 30+ Free Online Tools">
+<meta property="og:description" content="Calculators, text tools, translator, spell checker, creative generators and simple wellness logs. Free and easy to use.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <style>
@@ -30,14 +32,22 @@ footer{padding:32px 18px 42px;text-align:center;color:#667085;font-size:13px}.fo
 @media(max-width:760px){.toolbar{display:block}.search{max-width:none;margin-top:12px}.info-grid,.features{grid-template-columns:1fr}.pro-grid{grid-template-columns:1fr 1fr}.points{grid-template-columns:1fr}.hero-inner{margin-top:48px}.hero h1{letter-spacing:-2.5px}.stats{grid-template-columns:1fr 1fr 1fr}.wrap{padding:0 14px}}
 @media(max-width:430px){.pro-grid{grid-template-columns:1fr}.hero-actions a{width:100%}.stats strong{font-size:17px}.stats span{font-size:11px}}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S2MS3MCQ6M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S2MS3MCQ6M');
+</script>
 </head>
 <body>
 <header class="hero">
 <nav class="nav"><div class="brand">EasyTools</div><a href="#tools">Browse tools</a></nav>
 <div class="hero-inner">
-<div class="badge">✦ Free · Fast · No signup</div>
-<h1>Make everyday tasks easier.</h1>
-<p>Simple browser tools for calculations, business documents, QR codes, text and more — ready when you need them.</p>
+<div class="badge">✦ 30+ FREE TOOLS · NO SIGNUP</div>
+<h1>One simple place.<br>So many things done.</h1>
+<p>Calculate, write, translate, create and keep track — with a growing collection of free, mobile-friendly tools for everyday life, study and work.</p>
 <div class="hero-actions"><a class="primary" href="#tools">Explore free tools</a><a class="secondary" href="#about">Why EasyTools?</a></div>
 </div>
 </header>
@@ -48,10 +58,11 @@ footer{padding:32px 18px 42px;text-align:center;color:#667085;font-size:13px}.fo
 </section>
 
 <section class="stats">
-<div class="stat"><strong>22+</strong><span>free tools</span></div>
+<div class="stat"><strong>30+</strong><span>free tools</span></div>
 <div class="stat"><strong>0</strong><span>signup required</span></div>
 <div class="stat"><strong>100%</strong><span>browser friendly</span></div>
 </section>
+<section class="panel" style="margin:16px 0 4px"><div class="info-grid"><div><span class="label">FOR EVERYDAY LIFE</span><h2>Useful tools, without the fuss.</h2><p>Work out a discount, translate a message, check an English paragraph, style your social bio or log your daily steps. Search the tools and open what you need in seconds.</p></div><div><span class="label">SIMPLE BY DESIGN</span><h2>Made for phones and desktops.</h2><p>No account is needed for the core tools. Some online features use third-party services and require an internet connection. Personal tracker entries stay in this browser on this device.</p></div></div></section>
 
 <section class="grid" id="toolGrid">
 <div class="card tool-card" data-name="percentage calculator"><div class="icon">💰</div><h3>Percentage Calculator</h3><p>Calculate percentages in seconds.</p><button onclick="openTool('percent')">Open tool</button></div>
@@ -78,6 +89,13 @@ footer{padding:32px 18px 42px;text-align:center;color:#667085;font-size:13px}.fo
 <div class="card tool-card" data-name="grammar fixer english grammar checker"><div class="icon">✅</div><h3>English Grammar Fixer</h3><p>Fix common grammar, capitalization and punctuation mistakes.</p><button onclick="openTool('grammar')">Open tool</button></div>
 <div class="card tool-card" data-name="text to speech voice reader"><div class="icon">🔊</div><h3>Text to Speech</h3><p>Listen to your text with your device's available voices.</p><button onclick="openTool('tts')">Open tool</button></div>
 <div class="card tool-card" data-name="reading time calculator words per minute"><div class="icon">⏱️</div><h3>Reading Time</h3><p>Estimate how long your text takes to read.</p><button onclick="openTool('reading')">Open tool</button></div>
+<div class="card tool-card" data-name="fancy text letters font generator stylish text unicode"><div class="icon">𝓐</div><h3>Fancy Letters</h3><p>Turn ordinary text into stylish Unicode lettering for bios and captions.</p><button onclick="openTool('fancy')">Open tool</button></div>
+<div class="card tool-card" data-name="name generator random names character brand username"><div class="icon">✨</div><h3>Name Generator</h3><p>Generate creative names for characters, projects and usernames.</p><button onclick="openTool('names')">Open tool</button></div>
+<div class="card tool-card" data-name="language translator translate translation"><div class="icon">🌐</div><h3>Language Translator</h3><p>Translate text between many languages online.</p><button onclick="openTool('translator')">Open tool</button></div>
+<div class="card tool-card" data-name="english spelling spell checker paragraph dictionary"><div class="icon">🔤</div><h3>Paragraph Spell Checker</h3><p>Check English spelling in a paragraph and review suggestions.</p><button onclick="openTool('spellcheck')">Open tool</button></div>
+<div class="card tool-card" data-name="calorie tracker calories nutrition daily"><div class="icon">🥗</div><h3>Calorie Tracker</h3><p>Record daily calories and see your running total.</p><button onclick="openTool('calories')">Open tool</button></div>
+<div class="card tool-card" data-name="weight tracker body weight progress"><div class="icon">⚖️</div><h3>Weight Tracker</h3><p>Log your weight and follow changes over time.</p><button onclick="openTool('wellness')">Open tool</button></div>
+<div class="card tool-card" data-name="step counter steps pedometer daily goal"><div class="icon">👟</div><h3>Step Counter</h3><p>Log daily steps and track your personal goal.</p><button onclick="openTool('steps')">Open tool</button></div>
 </section>
 
 <section id="percent" class="card tool"><h2>Percentage Calculator</h2><input id="p1" type="number" placeholder="Percentage e.g. 15"><input id="p2" type="number" placeholder="Number e.g. 200"><button onclick="calcPercent()">Calculate</button><div id="pr" class="result"></div><button class="close" onclick="closeTools()">Close</button></section>
@@ -104,7 +122,15 @@ footer{padding:32px 18px 42px;text-align:center;color:#667085;font-size:13px}.fo
 <section id="grammar" class="card tool"><h2>English Grammar Fixer</h2><textarea id="grammarText" placeholder="Paste your English text here..."></textarea><button onclick="fixGrammar()">Fix Common Errors</button><div id="grammarr" class="result"></div><button class="close" onclick="closeTools()">Close</button></section>
 <section id="tts" class="card tool"><h2>Text to Speech</h2><textarea id="ttsText" placeholder="Type or paste text to hear it..."></textarea><select id="ttsVoice"><option value="">Default device voice</option></select><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button onclick="speakText()">▶ Speak</button><button class="close" onclick="stopSpeaking()">■ Stop</button></div><div id="ttsr" class="result">Your device's available voices will appear above.</div><button class="close" onclick="closeTools()">Close</button></section>
 <section id="reading" class="card tool"><h2>Reading Time Calculator</h2><textarea id="readingText" placeholder="Paste your article or paragraph here..."></textarea><input id="wpm" type="number" min="80" max="1000" value="200" placeholder="Reading speed (words per minute)"><button onclick="calcReadingTime()">Calculate Reading Time</button><div id="readingr" class="result"></div><button class="close" onclick="closeTools()">Close</button></section>
+<section id="fancy" class="card tool"><h2>Fancy Letters Generator</h2><p style="color:#667085">Type a message, choose a style and copy the result for your social bio, caption or profile.</p><textarea id="fancyInput" placeholder="Type your text here..."></textarea><select id="fancyStyle"><option value="script">𝓢𝓬𝓻𝓲𝓹𝓽</option><option value="bold">𝐁𝐨𝐥𝐝</option><option value="italic">𝘐𝘵𝘢𝘭𝘪𝘤</option><option value="mono">𝙼𝚘𝚗𝚘</option><option value="bubble">ⓑⓤⓑⓑⓛⓔ</option><option value="wide">Ｗｉｄｅ</option></select><button onclick="makeFancy()">Create Fancy Text</button><div id="fancyResult" class="result" aria-live="polite"></div><button onclick="copyFancy()">Copy Fancy Text</button><button class="close" onclick="closeTools()">Close</button></section>
+<section id="names" class="card tool"><h2>Creative Name Generator</h2><p style="color:#667085">Generate fresh ideas for characters, gaming names, projects or usernames.</p><select id="nameType"><option value="all">Any style</option><option value="fantasy">Fantasy</option><option value="modern">Modern</option><option value="nature">Nature-inspired</option><option value=" gamer">Gamer / username</option></select><input id="nameKeyword" placeholder="Optional word or theme (e.g. moon, brave)"><button onclick="generateNames()">Generate Names</button><div id="nameResult" class="result" aria-live="polite">Your name ideas will appear here.</div><button class="close" onclick="closeTools()">Close</button></section>
 
+
+<section id="translator" class="card tool"><h2>🌐 Language Translator</h2><p style="color:#667085">Internet connection required. Translation is provided by an external service; review important translations before using them.</p><textarea id="translateInput" placeholder="Enter text to translate..."></textarea><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><select id="translateFrom"><option value="en">English</option><option value="ur">Urdu</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ar">Arabic</option><option value="hi">Hindi</option><option value="id">Indonesian</option><option value="zh">Chinese</option><option value="pt">Portuguese</option><option value="ru">Russian</option><option value="ja">Japanese</option><option value="tr">Turkish</option></select><select id="translateTo"><option value="ur">Urdu</option><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ar">Arabic</option><option value="hi">Hindi</option><option value="id">Indonesian</option><option value="zh">Chinese</option><option value="pt">Portuguese</option><option value="ru">Russian</option><option value="ja">Japanese</option><option value="tr">Turkish</option></select></div><button onclick="translateText()">Translate</button><div id="translateResult" class="result" aria-live="polite"></div><button onclick="copyResult('translateResult')">Copy translation</button><button class="close" onclick="closeTools()">Close</button></section>
+<section id="spellcheck" class="card tool"><h2>🔤 English Paragraph Spell Checker</h2><p style="color:#667085">Uses an online spelling and grammar service. Your text is sent to that service for checking. Not intended for confidential text.</p><textarea id="spellInput" spellcheck="true" lang="en" placeholder="Paste your English paragraph here..."></textarea><button onclick="checkSpelling()">Check spelling</button><div id="spellResult" class="result" aria-live="polite"></div><button class="close" onclick="closeTools()">Close</button></section>
+<section id="calories" class="card tool"><h2>🥗 Daily Calorie Log</h2><p style="color:#667085">Manually record calories from meals. This is a simple log, not a medical or nutrition recommendation.</p><input id="foodName" placeholder="Food or meal name"><input id="foodCalories" type="number" min="0" placeholder="Calories (kcal)"><button onclick="addCalories()">Add meal</button><div id="calorieResult" class="result"></div><button onclick="clearCalories()">Clear today's log</button><button class="close" onclick="closeTools()">Close</button></section>
+<section id="wellness" class="card tool"><h2>⚖️ Weight Tracker</h2><p style="color:#667085">Record your weight manually. Entries are saved on this device in this browser.</p><input id="weightValue" type="number" min="0" step="0.1" placeholder="Weight"><select id="weightUnit"><option value="kg">kg</option><option value="lb">lb</option></select><button onclick="addWeight()">Save weight entry</button><div id="weightResult" class="result"></div><button onclick="clearWeights()">Clear weight history</button><button class="close" onclick="closeTools()">Close</button></section>
+<section id="steps" class="card tool"><h2>👟 Daily Step Counter</h2><p style="color:#667085">Enter the step count shown by your phone or watch. This page does not automatically access device sensors.</p><input id="stepValue" type="number" min="0" placeholder="Steps today"><input id="stepGoal" type="number" min="1" value="10000" placeholder="Daily goal"><button onclick="saveSteps()">Save today's steps</button><div id="stepResult" class="result"></div><button class="close" onclick="closeTools()">Close</button></section>
 <section class="features">
 <div class="panel feature"><b>⚡ Fast</b><span>Most tools work instantly in your browser.</span></div>
 <div class="panel feature"><b>📱 Mobile first</b><span>Designed to be comfortable on phones.</span></div>
@@ -134,7 +160,7 @@ footer{padding:32px 18px 42px;text-align:center;color:#667085;font-size:13px}.fo
 </div>
 </section>
 <section class="card faq"><span class="label">FAQ</span><h2>Frequently asked questions</h2><details><summary>Are the tools free?</summary><p>Yes. The current core tools are free to use.</p></details><details><summary>Do I need an account?</summary><p>No account is required for the current tools.</p></details><details><summary>Will there be premium tools?</summary><p>Potentially. Premium features will only be activated after payment and data-handling services are properly configured.</p></details></section>
-<section class="card legal" id="privacy"><span class="label">PRIVACY</span><h2>Privacy Policy</h2><p>The current tools are designed to process your entries in the browser and do not require an EasyTools account. If analytics, advertising, contact forms or other third-party services are added, this policy will be updated to explain their data practices.</p></section>
+<section class="card legal" id="privacy"><span class="label">PRIVACY</span><h2>Privacy Policy</h2><p>The current tools are designed to process your entries in the browser and do not require an EasyTools account. EasyTools uses Google Analytics 4 to understand site traffic and improve the service. Google Analytics may use cookies or similar technologies and collect information such as pages viewed, interactions, browser and device details, and approximate location. Avoid entering sensitive personal information into the tools. You can manage cookies through your browser settings. Where required by applicable law, obtain and honor user consent before activating analytics.</p></section>
 <section class="card legal" id="terms"><span class="label">TERMS</span><h2>Terms of Use</h2><p>EasyTools provides general-purpose tools for convenience. Check results before relying on them for important financial, business or other decisions. Use the service lawfully and responsibly.</p></section>
 </main>
 <footer><strong>EasyTools</strong><div class="footer-links"><a href="#tools">Tools</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a></div><span>© 2026 EasyTools · Free tools for everyone.</span></footer>
@@ -142,6 +168,7 @@ footer{padding:32px 18px 42px;text-align:center;color:#667085;font-size:13px}.fo
 <script>
 function openTool(id){document.querySelectorAll('.tool').forEach(x=>x.classList.remove('active'));const el=document.getElementById(id);el.classList.add('active');el.scrollIntoView({behavior:'smooth',block:'center'})}
 function closeTools(){document.querySelectorAll('.tool').forEach(x=>x.classList.remove('active'));document.getElementById('tools').scrollIntoView({behavior:'smooth',block:'start'})}
+document.addEventListener('DOMContentLoaded',()=>{const requested=new URLSearchParams(location.search).get('tool');if(requested){openTool(requested)}});
 function filterTools(){const q=document.getElementById('toolSearch').value.toLowerCase().trim();document.querySelectorAll('.tool-card').forEach(c=>c.style.display=c.dataset.name.includes(q)?'block':'none')}
 function valid(...v){return v.every(x=>Number.isFinite(x))}
 function calcPercent(){let a=+p1.value,b=+p2.value;pr.textContent=valid(a,b)?`${a}% of ${b} = ${a*b/100}`:'Enter valid numbers'}
@@ -202,6 +229,42 @@ function calcAverage(){
   avgr.textContent=`Average: ${avg.toFixed(4).replace(/\.?0+$/,'')}\nNumbers: ${nums.length}`;
 }
 
+
+function mapAlphabet(text, upperStart, lowerStart){
+  return Array.from(text,ch=>{
+    const code=ch.codePointAt(0);
+    if(code>=65&&code<=90) return String.fromCodePoint(upperStart+(code-65));
+    if(code>=97&&code<=122) return String.fromCodePoint(lowerStart+(code-97));
+    return ch;
+  }).join('');
+}
+function makeFancy(){
+  const text=fancyInput.value;
+  if(!text.trim()){fancyResult.textContent='Type something first';return;}
+  const style=fancyStyle.value;
+  const maps={script:[0x1D4D0,0x1D4EA],bold:[0x1D400,0x1D41A],italic:[0x1D434,0x1D44E],mono:[0x1D670,0x1D68A]};
+  let out=text;
+  if(maps[style]) out=mapAlphabet(text,...maps[style]);
+  else if(style==='bubble') out=Array.from(text,ch=>{const c=ch.codePointAt(0);if(c>=65&&c<=90)return String.fromCodePoint(0x24B6+c-65);if(c>=97&&c<=122)return String.fromCodePoint(0x24D0+c-97);return ch;}).join('');
+  else if(style==='wide') out=text.replace(/[!-~]/g,ch=>String.fromCodePoint(ch.charCodeAt(0)+0xFEE0)).replace(/ /g,'　');
+  fancyResult.textContent=out;
+}
+async function copyFancy(){const t=fancyResult.textContent;if(!t||t==='Type something first')return;try{await navigator.clipboard.writeText(t);fancyResult.textContent=t+'\n\nCopied!';}catch(e){fancyResult.textContent=t+'\n\nSelect and copy the text above.'}}
+function generateNames(){
+ const type=nameType.value.trim(),key=nameKeyword.value.trim();
+ const sets={
+ fantasy:['Aeloria','Thornwick','Eldrin','Vaelora','Mystral','Caelwyn','Orinth','Zephyra','Draven','Elowen','Nyxara','Riven'],
+ modern:['Mila Hart','Leo Bennett','Aria Collins','Noah Hayes','Zara Quinn','Ethan Brooks','Ivy Morgan','Kai Parker','Nora Blake','Luca Reed'],
+ nature:['Willow Vale','River Stone','Sage Meadow','Cedar Bloom','Iris Wilder','Rowan Skye','Juniper Lake','Ash Fern','Hazel Dawn','Briar Moon'],
+ 'gamer':['NovaVex','PixelRogue','ShadowByte','FrostNova','EchoStrike','NeonFalcon','MysticQuest','LunarGlitch','BlazeOrbit','CyberWisp'],
+ all:['Avery Lane','Nova Quinn','Kai Mercer','Luna Vale','Rowan Ellis','Milo West','Aria Sol','Jude Rivers','Zara Moon','Eden Blake','Riley Storm','Sage Taylor']
+ };
+ let pool=sets[type]||sets.all;
+ if(key){const clean=key.replace(/[^a-z0-9]/gi,'').slice(0,14);pool=pool.map((n,i)=>i%2===0?clean.charAt(0).toUpperCase()+clean.slice(1)+' '+n.split(' ').slice(-1)[0]:n+' '+clean.charAt(0).toUpperCase()+clean.slice(1));}
+ const chosen=[];while(chosen.length<6){const n=pool[Math.floor(Math.random()*pool.length)];if(!chosen.includes(n))chosen.push(n)}
+ nameResult.textContent=chosen.map((n,i)=>(i+1)+'. '+n).join('\n');
+}
+
 function escapeHtml(s){return s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
 async function lookupWord(){
   const word=dictWord.value.trim().toLowerCase();
@@ -256,6 +319,22 @@ function speakText(){
   window.speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(text); const i=Number(ttsVoice.value); if(Number.isInteger(i)&&voices[i])u.voice=voices[i]; u.onstart=()=>ttsr.textContent='Speaking…'; u.onend=()=>ttsr.textContent='Finished.'; window.speechSynthesis.speak(u);
 }
 function stopSpeaking(){if('speechSynthesis' in window)window.speechSynthesis.cancel();ttsr.textContent='Speech stopped.'}
+
+
+async function translateText(){const t=document.getElementById('translateInput').value.trim(),from=document.getElementById('translateFrom').value,to=document.getElementById('translateTo').value,out=document.getElementById('translateResult');if(!t){out.textContent='Enter text to translate.';return}if(from===to){out.textContent=t;return}out.textContent='Translating…';try{const u='https://api.mymemory.translated.net/get?q='+encodeURIComponent(t.slice(0,4500))+'&langpair='+encodeURIComponent(from+'|'+to);const r=await fetch(u),d=await r.json();if(d.responseStatus!==200)throw Error(d.responseDetails||'Translation service unavailable');out.textContent=d.responseData.translatedText||'No translation returned.'}catch(e){out.textContent='Could not translate right now. Check your connection or try again later. '+e.message}}
+async function checkSpelling(){const t=document.getElementById('spellInput').value.trim(),out=document.getElementById('spellResult');if(!t){out.textContent='Paste a paragraph first.';return}out.textContent='Checking…';try{const body=new URLSearchParams({text:t,language:'en-US'});const r=await fetch('https://api.languagetool.org/v2/check',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body});if(!r.ok)throw Error('Service unavailable');const d=await r.json();const issues=(d.matches||[]).filter(x=>x.rule&&x.rule.issueType==='misspelling');if(!issues.length){out.textContent='No spelling mistakes found by the checker. Browser spellcheck is also enabled in the text box.';return}out.textContent=issues.map((x,i)=>`${i+1}. “${x.context.text.slice(x.context.offset,x.context.offset+x.context.length)}” → ${(x.replacements||[]).slice(0,4).map(y=>y.value).join(', ')||'No suggestion'}`).join('\n')+'\n\nSpelling suggestions only; review them before changing your text.'}catch(e){out.textContent='The online checker is unavailable right now. You can still use your browser’s built-in spellcheck (red underlines) in the text box.'}}
+function copyResult(id){const t=document.getElementById(id).textContent;if(navigator.clipboard&&t)navigator.clipboard.writeText(t).catch(()=>{});}
+function dayKey(){return new Date().toISOString().slice(0,10)}
+function readLog(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return []}}
+function addCalories(){const n=document.getElementById('foodName').value.trim(),c=Number(document.getElementById('foodCalories').value);if(!n||!Number.isFinite(c)||c<0){calorieResult.textContent='Enter a meal name and valid calories.';return}const a=readLog('etCalories').filter(x=>x.day===dayKey());a.push({day:dayKey(),name:n,cal:c});localStorage.setItem('etCalories',JSON.stringify(a));renderCalories();foodName.value='';foodCalories.value=''}
+function renderCalories(){const a=readLog('etCalories').filter(x=>x.day===dayKey());const total=a.reduce((s,x)=>s+x.cal,0);calorieResult.textContent=`Today: ${total} kcal\n`+(a.length?a.map(x=>`${x.name}: ${x.cal} kcal`).join('\n'):'No meals logged yet.')}
+function clearCalories(){localStorage.setItem('etCalories',JSON.stringify(readLog('etCalories').filter(x=>x.day!==dayKey())));renderCalories()}
+function addWeight(){const v=Number(weightValue.value),u=weightUnit.value;if(!Number.isFinite(v)||v<=0){weightResult.textContent='Enter a valid weight.';return}const a=readLog('etWeights');a.push({date:new Date().toLocaleDateString(),value:v,unit:u,stamp:Date.now()});localStorage.setItem('etWeights',JSON.stringify(a));renderWeights();weightValue.value=''}
+function renderWeights(){const a=readLog('etWeights');weightResult.textContent=a.length?a.slice(-12).reverse().map(x=>`${x.date}: ${x.value} ${x.unit}`).join('\n'):'No weight entries yet.'}
+function clearWeights(){localStorage.removeItem('etWeights');renderWeights()}
+function saveSteps(){const v=Number(stepValue.value),g=Number(stepGoal.value)||10000;if(!Number.isFinite(v)||v<0){stepResult.textContent='Enter a valid step count.';return}localStorage.setItem('etSteps',JSON.stringify({day:dayKey(),steps:v,goal:g}));renderSteps()}
+function renderSteps(){const a=JSON.parse(localStorage.getItem('etSteps')||'null');if(!a||a.day!==dayKey()){stepResult.textContent='No steps recorded today.';return}const pct=Math.min(100,a.steps/a.goal*100);stepResult.textContent=`${a.steps.toLocaleString()} steps / ${a.goal.toLocaleString()} goal\n${pct.toFixed(1)}% of goal${pct>=100?' — goal reached!':''}`}
+document.addEventListener('DOMContentLoaded',()=>{renderCalories();renderWeights();renderSteps()});
 
 </script>
 </body>
